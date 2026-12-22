@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import { Check, Loader2, SplitSquareHorizontal } from 'lucide-react';
 import { wallColors, type WallColor } from '../data/content';
 import { DemoBadge, Reveal, SectionHead } from '../components/ui';
+import { asset } from '../lib/asset';
 
-const ROOM = '/images/config-room.jpg';
-const MASK = '/images/config-mask.png';
+const ROOM = asset('images/config-room.jpg');
+const MASK = asset('images/config-mask.png');
 
 type Prepared = {
   w: number;

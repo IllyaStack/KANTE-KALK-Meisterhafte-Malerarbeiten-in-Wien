@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowDownRight, ArrowRight } from 'lucide-react';
 import { BeforeAfter } from '../components/BeforeAfter';
+import { asset } from '../lib/asset';
 
 export function Hero() {
   const reduce = useReducedMotion();
@@ -39,8 +40,8 @@ export function Hero() {
           transition={{ duration: 1.3, delay: 0.1, ease: [0.65, 0, 0.35, 1] }}
         >
           <BeforeAfter
-            before="/images/hero-before.jpg"
-            after="/images/hero-after.jpg"
+            before={asset('images/hero-before.jpg')}
+            after={asset('images/hero-after.jpg')}
             alt="Altbau-Wohnzimmer in Wien"
             initial={52}
             priority

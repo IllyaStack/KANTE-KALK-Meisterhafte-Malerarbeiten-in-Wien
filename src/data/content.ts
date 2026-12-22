@@ -1,3 +1,5 @@
+import { asset } from '../lib/asset';
+
 export const company = {
   name: 'KANTE & KALK',
   claim: 'Meisterhafte Malerarbeiten in Wien',
@@ -36,7 +38,7 @@ export const services: Service[] = [
     title: 'Innenmalerei',
     lead: 'Wände und Decken in Wohnungen, Häusern und Büros – sauber abgeklebt, gleichmäßig deckend, mit emissionsarmen Farben.',
     points: ['Wand- und Deckenanstriche', 'Lackierung von Türen & Fenstern', 'Schutz von Böden und Möbeln'],
-    image: '/images/service-innen.jpg',
+    image: asset('images/service-innen.jpg'),
     alt: 'Frisch gestrichene Wandecke mit Farbroller auf Farbwanne',
   },
   {
@@ -45,7 +47,7 @@ export const services: Service[] = [
     title: 'Fassadenanstrich',
     lead: 'Witterungsbeständige Anstriche für Einfamilienhäuser und Gründerzeitfassaden – abgestimmt auf Untergrund und Bestand.',
     points: ['Reinigung & Untergrundprüfung', 'Silikat- und Kalkfarben', 'Gerüstkoordination'],
-    image: '/images/service-fassade.jpg',
+    image: asset('images/service-fassade.jpg'),
     alt: 'Restaurierte Gründerzeitfassade mit Fensterornament in Sandton',
   },
   {
@@ -54,7 +56,7 @@ export const services: Service[] = [
     title: 'Putzarbeiten',
     lead: 'Von der Ausbesserung einzelner Risse bis zur vollflächigen Glättung – mineralisch, diffusionsoffen und dauerhaft.',
     points: ['Spachteln in Q2–Q4', 'Kalk- und Lehmputze', 'Riss- und Schadstellensanierung'],
-    image: '/images/service-putz.jpg',
+    image: asset('images/service-putz.jpg'),
     alt: 'Hand mit Glättkelle beim Auftragen von Kalkputz',
   },
   {
@@ -63,7 +65,7 @@ export const services: Service[] = [
     title: 'Renovierung',
     lead: 'Koordinierte Renovierung bewohnter oder leerstehender Räume – mit klarem Ablauf, festen Ansprechpersonen und besenreiner Übergabe.',
     points: ['Tapetenentfernung', 'Schimmel- und Wasserschadenbehandlung', 'Altbau-Stuck instandsetzen'],
-    image: '/images/service-sanierung.jpg',
+    image: asset('images/service-sanierung.jpg'),
     alt: 'Altbauzimmer während der Renovierung mit abgeklebten Fenstern und Leiter',
   },
   {
@@ -72,7 +74,7 @@ export const services: Service[] = [
     title: 'Dekorative Oberflächen',
     lead: 'Kalkglätte, Lasuren und Stucco Veneziano – handwerkliche Oberflächen mit Tiefe, die Licht und Raum verändern.',
     points: ['Stucco Veneziano & Tadelakt-Optik', 'Kalklasuren', 'Akzentwände & Farbberatung'],
-    image: '/images/service-dekor.jpg',
+    image: asset('images/service-dekor.jpg'),
     alt: 'Dekorative Kalkglätte in tiefem Terrakotta mit Messingschalter',
   },
 ];
@@ -95,8 +97,8 @@ export const projects: Project[] = [
     place: 'Wien-Neubau',
     category: 'Innenmalerei · Putz',
     scope: 'Rissbehandlung, Q3-Spachtelung, Wandanstrich in Salbeigrün, Stuckdecke ausgebessert.',
-    before: '/images/project1-before.jpg',
-    after: '/images/project1-after.jpg',
+    before: asset('images/project1-before.jpg'),
+    after: asset('images/project1-after.jpg'),
     alt: 'Altbauküche',
   },
   {
@@ -105,8 +107,8 @@ export const projects: Project[] = [
     place: 'Wien-Wieden',
     category: 'Fassade',
     scope: 'Reinigung, Ornamentergänzung, Silikatanstrich in Sandton mit weißen Faschen.',
-    before: '/images/project2-before.jpg',
-    after: '/images/project2-after.jpg',
+    before: asset('images/project2-before.jpg'),
+    after: asset('images/project2-after.jpg'),
     alt: 'Gründerzeitfassade',
   },
   {
@@ -115,8 +117,8 @@ export const projects: Project[] = [
     place: 'Wien-Leopoldstadt',
     category: 'Dekorative Oberflächen',
     scope: 'Untergrund egalisiert, Akzentwand in anthrazitfarbener Kalkglätte, Restflächen in Weiß.',
-    before: '/images/project3-before.jpg',
-    after: '/images/project3-after.jpg',
+    before: asset('images/project3-before.jpg'),
+    after: asset('images/project3-after.jpg'),
     alt: 'Büroatelier',
   },
   {
@@ -125,8 +127,8 @@ export const projects: Project[] = [
     place: 'Baden bei Wien',
     category: 'Renovierung',
     scope: 'Alttapete entfernt, Decke saniert, mineralische Kalklasur in warmem Ziegelton.',
-    before: '/images/project4-before.jpg',
-    after: '/images/project4-after.jpg',
+    before: asset('images/project4-before.jpg'),
+    after: asset('images/project4-after.jpg'),
     alt: 'Schlafzimmer',
   },
 ];

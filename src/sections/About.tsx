@@ -1,4 +1,5 @@
 import { Reveal, SectionHead } from '../components/ui';
+import { asset } from '../lib/asset';
 
 export function About() {
   return (
@@ -41,7 +42,7 @@ export function About() {
             <figure>
               <div className="aspect-[3/4] overflow-hidden bg-sand">
                 <img
-                  src="/images/service-putz.jpg"
+                  src={asset('images/service-putz.jpg')}
                   alt="Hand mit Glättkelle beim präzisen Auftragen von mineralischem Putz"
                   loading="lazy"
                   decoding="async"
@@ -53,7 +54,7 @@ export function About() {
             <figure className="sm:mt-12">
               <div className="aspect-[3/4] overflow-hidden bg-sand">
                 <img
-                  src="/images/service-innen.jpg"
+                  src={asset('images/service-innen.jpg')}
                   alt="Frisch gestrichene Altbauecke mit Farbroller in warmem Kalkweiß"
                   loading="lazy"
                   decoding="async"
